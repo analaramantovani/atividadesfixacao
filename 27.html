@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo oninput</title>
+</head>
+<body>
+  <input type="text" id="input" placeholder="Digite algo aqui" oninput="console()">
+
+  <script>
+    function console() {
+      var texto = document.getElementById("input").value;
+      console.log(texto);
+    }
+  </script>
+</body>
+</html>
